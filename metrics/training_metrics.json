@@ -1,0 +1,8 @@
+{
+  "best_val_accuracy": 0.6880000233650208,
+  "best_hyperparameters": {
+    "learning_rate": 0.001,
+    "dropout_rate": 0.7
+  },
+  "num_models_trained": 9
+}
